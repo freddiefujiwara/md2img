@@ -132,7 +132,7 @@ defineExpose(
 
 <template>
   <div
-    class="lg:hidden fixed inset-x-0 z-30 border-t border-slate-200 bg-white/95 backdrop-blur"
+    class="lg:hidden fixed inset-x-0 z-30 border-t border-[var(--border)] bg-[var(--bg)]/95 backdrop-blur"
     :style="{
       bottom: `calc(${toolbarOffset}px + env(safe-area-inset-bottom, 0px))`,
       paddingBottom: '0.5rem',
@@ -142,7 +142,7 @@ defineExpose(
       <div class="flex gap-2 min-w-max" role="toolbar" aria-label="Markdown toolbar">
         <button
           type="button"
-          class="px-3 py-2 rounded-lg border border-slate-200 bg-white text-sm font-semibold shadow-sm"
+          class="px-4 py-2 rounded-lg border border-[var(--border)] bg-[var(--surface-elevated)] text-[var(--link)] font-bold shadow-sm active:scale-95 transition-all"
           data-action="heading"
           @mousedown.prevent
           @touchstart.prevent.stop="handleLineAction('heading')"
@@ -152,7 +152,7 @@ defineExpose(
         </button>
         <button
           type="button"
-          class="px-3 py-2 rounded-lg border border-slate-200 bg-white text-sm font-semibold shadow-sm"
+          class="px-4 py-2 rounded-lg border border-[var(--border)] bg-[var(--surface-elevated)] text-[var(--link)] font-bold shadow-sm active:scale-95 transition-all"
           data-action="list"
           @mousedown.prevent
           @touchstart.prevent.stop="handleLineAction('list')"
@@ -162,7 +162,7 @@ defineExpose(
         </button>
         <button
           type="button"
-          class="px-3 py-2 rounded-lg border border-slate-200 bg-white text-sm font-semibold shadow-sm"
+          class="px-4 py-2 rounded-lg border border-[var(--border)] bg-[var(--surface-elevated)] text-[var(--link)] font-bold shadow-sm active:scale-95 transition-all"
           data-action="quote"
           @mousedown.prevent
           @touchstart.prevent.stop="handleLineAction('quote')"
@@ -172,7 +172,7 @@ defineExpose(
         </button>
         <button
           type="button"
-          class="px-3 py-2 rounded-lg border border-slate-200 bg-white text-sm font-semibold shadow-sm"
+          class="px-4 py-2 rounded-lg border border-[var(--border)] bg-[var(--surface-elevated)] text-[var(--link)] font-bold shadow-sm active:scale-95 transition-all"
           data-action="bold"
           @mousedown.prevent
           @touchstart.prevent.stop="handleSnippetAction('**', 1)"
@@ -182,7 +182,7 @@ defineExpose(
         </button>
         <button
           type="button"
-          class="px-3 py-2 rounded-lg border border-slate-200 bg-white text-sm font-semibold shadow-sm"
+          class="px-4 py-2 rounded-lg border border-[var(--border)] bg-[var(--surface-elevated)] text-[var(--link)] font-bold shadow-sm active:scale-95 transition-all"
           data-action="strike"
           @mousedown.prevent
           @touchstart.prevent.stop="handleSnippetAction('~~~~', 2)"
@@ -192,7 +192,7 @@ defineExpose(
         </button>
         <button
           type="button"
-          class="px-3 py-2 rounded-lg border border-slate-200 bg-white text-sm font-semibold shadow-sm"
+          class="px-4 py-2 rounded-lg border border-[var(--border)] bg-[var(--surface-elevated)] text-[var(--link)] font-bold shadow-sm active:scale-95 transition-all"
           data-action="code"
           @mousedown.prevent
           @touchstart.prevent.stop="handleSnippetAction('``', 1)"
@@ -202,7 +202,7 @@ defineExpose(
         </button>
         <button
           type="button"
-          class="px-3 py-2 rounded-lg border border-slate-200 bg-white text-sm font-semibold shadow-sm"
+          class="px-4 py-2 rounded-lg border border-[var(--border)] bg-[var(--surface-elevated)] text-[var(--link)] font-bold shadow-sm active:scale-95 transition-all"
           data-action="table"
           @mousedown.prevent
           @touchstart.prevent.stop="handleSnippetAction('|', 1)"
@@ -212,7 +212,7 @@ defineExpose(
         </button>
         <button
           type="button"
-          class="px-3 py-2 rounded-lg border border-slate-200 bg-white text-sm font-semibold shadow-sm"
+          class="px-4 py-2 rounded-lg border border-[var(--border)] bg-[var(--surface-elevated)] text-[var(--link)] font-bold shadow-sm active:scale-95 transition-all"
           data-action="table-divider"
           @mousedown.prevent
           @touchstart.prevent.stop="handleSnippetAction('|-', 2)"
@@ -222,7 +222,7 @@ defineExpose(
         </button>
         <button
           type="button"
-          class="px-3 py-2 rounded-lg border border-slate-200 bg-white text-sm font-semibold shadow-sm"
+          class="px-4 py-2 rounded-lg border border-[var(--border)] bg-[var(--surface-elevated)] text-[var(--link)] font-bold shadow-sm active:scale-95 transition-all"
           data-action="rule"
           @mousedown.prevent
           @touchstart.prevent.stop="handleLineAction('rule')"
